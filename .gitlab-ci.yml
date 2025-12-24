@@ -1,0 +1,46 @@
+# .gitlab-ci.yml
+
+image: docker:25.0
+
+services:
+  - docker:25.0-dind
+
+variables:
+  AWS_REGION: us-east-1                 # ← Your region
+  ECR_REPOSITORY: siau-frontend      # ← Your ECR repo name
+  DOCKER_TLS_CERTDIR: ""                # ← Disable TLS certs entirely
+  DOCKER_HOST: tcp://docker:2375        # ← Use plain HTTP port (2375 instead of 2376)
+
+stages:
+  - build-and-push
+
+before_script:
+  # Install AWS CLI via apk (native, no Python issues)
+  - apk add --no-cache aws-cli
+  # Optional: verify
+  - aws --version
+  # ECR login (now works with insecure dind)
+  - aws ecr get-login-password --region $AWS_REGION | docker login --username AWS --password-stdin ${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com
+
+build-and-push:
+  stage: build-and-push
+  rules:
+    - if: $CI_COMMIT_BRANCH == "dev"
+      changes:
+        - src/**
+        - public/**
+        - package*.json
+        - vite.config.*
+        - Dockerfile
+        - nginx.conf
+        - .gitlab-ci.yml
+  script:
+    - ECR_REGISTRY="${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com"
+    - IMAGE_TAG=$CI_COMMIT_SHORT_SHA
+
+    - docker build -t $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG .
+
+    - docker push $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG
+
+    - docker tag $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG $ECR_REGISTRY/$ECR_REPOSITORY:latest
+    - docker push $ECR_REGISTRY/$ECR_REPOSITORY:latest

@@ -1,0 +1,70 @@
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import './App.css'
+import Login from './components/Login'
+import ProtectedRoute from './components/ProtectedRoute'
+import Listing from './pages/Listing'
+import Console from './pages/Console'
+import Editor from './pages/Editor'
+import Scripts from './pages/Scripts'
+import Configuration from './pages/Configuration'
+import Analytics from './pages/Analytics'
+
+function App() {
+  return (
+    <Router>
+      <Routes>
+        <Route path="/" element={<Login />} />
+        <Route 
+          path="/listing" 
+          element={
+            <ProtectedRoute>
+              <Listing />
+            </ProtectedRoute>
+          } 
+        />
+        <Route 
+          path="/console" 
+          element={
+            <ProtectedRoute>
+              <Console />
+            </ProtectedRoute>
+          } 
+        />
+        <Route 
+          path="/editor" 
+          element={
+            <ProtectedRoute>
+              <Editor />
+            </ProtectedRoute>
+          } 
+        />
+        <Route 
+          path="/scripts" 
+          element={
+            <ProtectedRoute>
+              <Scripts />
+            </ProtectedRoute>
+          } 
+        />
+        <Route 
+          path="/configuration" 
+          element={
+            <ProtectedRoute>
+              <Configuration />
+            </ProtectedRoute>
+          } 
+        />
+        <Route 
+          path="/analytics" 
+          element={
+            <ProtectedRoute>
+              <Analytics />
+            </ProtectedRoute>
+          } 
+        />
+      </Routes>
+    </Router>
+  )
+}
+
+export default App

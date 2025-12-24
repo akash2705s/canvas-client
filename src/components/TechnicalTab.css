@@ -1,0 +1,184 @@
+.technical-tab-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Top Row: KPI Widgets */
+.technical-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.technical-kpi-widget {
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.technical-kpi-widget--blue {
+  background: linear-gradient(135deg, rgba(28, 57, 142, 0.4) 0%, rgba(25, 60, 184, 0.4) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.technical-kpi-widget--green {
+  background: linear-gradient(135deg, rgba(13, 84, 43, 0.4) 0%, rgba(1, 102, 48, 0.4) 100%);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.technical-kpi-widget--purple {
+  background: linear-gradient(135deg, rgba(89, 22, 139, 0.4) 0%, rgba(110, 17, 176, 0.4) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.technical-kpi-widget--red {
+  background: linear-gradient(135deg, rgba(134, 16, 67, 0.4) 0%, rgba(163, 0, 76, 0.4) 100%);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.technical-kpi-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.technical-kpi-icon {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: transparent;
+}
+
+.technical-kpi-title {
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+}
+
+.technical-kpi-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.technical-kpi-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.technical-kpi-status {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  width: fit-content;
+  margin-top: 0.5rem;
+}
+
+.technical-kpi-status--good {
+  background: rgba(34, 197, 94, 0.2);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+/* Bottom Row: Device Distribution */
+.technical-device-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.technical-device-chart-panel,
+.technical-device-breakdown-panel {
+  background: linear-gradient(135deg, #1D293D 0%, #0F172B 100%);
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.technical-panel-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  margin: 0 0 1.5rem 0;
+}
+
+.technical-device-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.technical-device-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.technical-device-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.technical-device-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.technical-device-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #f1f5f9;
+}
+
+.technical-device-bar-container {
+  width: 100%;
+  height: 8px;
+  background: #1f2937;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.technical-device-bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.technical-device-percentage {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #9ca3af;
+  min-width: 50px;
+  text-align: right;
+}
+
+@media (max-width: 1024px) {
+  .technical-kpi-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .technical-device-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .technical-kpi-row {
+    grid-template-columns: 1fr;
+  }
+}
+
