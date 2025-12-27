@@ -168,13 +168,6 @@ function Header({
                 Brand Script
               </button>
             )}
-            <button className="btn-get-vast" onClick={handleGetVast}>
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M2 3h12M2 8h12M2 13h12M5 3v10M11 3v10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                <rect x="1.5" y="1.5" width="13" height="13" rx="1.5" stroke="currentColor" strokeWidth="1.5" />
-              </svg>
-              Get Vast
-            </button>
             <div className="profile-selector" ref={profileDropdownRef}>
               <button
                 className="btn-icon"

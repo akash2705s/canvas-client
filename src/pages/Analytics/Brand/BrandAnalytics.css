@@ -1,0 +1,409 @@
+.brand-analytics {
+  min-height: 100vh;
+  background: #0F172B;
+  padding: 2rem;
+  color: #FFFFFF;
+}
+
+/* Header Section */
+.brand-analytics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  gap: 2rem;
+}
+
+.brand-analytics-nav {
+  flex-shrink: 0;
+}
+
+.brand-analytics-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: none;
+  color: #94A3B8;
+  font-size: 0.875rem;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  transition: color 0.2s ease;
+}
+
+.brand-analytics-back-btn:hover {
+  color: #FFFFFF;
+}
+
+.brand-analytics-back-icon {
+  font-size: 1.25rem;
+}
+
+.brand-analytics-title-section {
+  flex: 1;
+  text-align: center;
+}
+
+.brand-analytics-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin: 0 0 0.25rem 0;
+}
+
+.brand-analytics-subtitle {
+  font-size: 0.875rem;
+  color: #94A3B8;
+  margin: 0;
+}
+
+.brand-analytics-date-selector {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.brand-analytics-calendar-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.brand-analytics-date-select {
+  background: transparent;
+  border: none;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.brand-analytics-dropdown-icon {
+  font-size: 0.75rem;
+  color: #94A3B8;
+}
+
+/* KPI Cards Section */
+.brand-analytics-kpi-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.brand-analytics-kpi-card {
+  background: linear-gradient(135deg, #1D293D 0%, #0F172B 100%);
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  min-height: 140px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.brand-analytics-kpi-card--blue {
+  background: linear-gradient(135deg, rgba(28, 57, 142, 0.4) 0%, rgba(25, 60, 184, 0.4) 100%);
+}
+
+.brand-analytics-kpi-card--purple {
+  background: linear-gradient(135deg, rgba(89, 22, 139, 0.4) 0%, rgba(110, 17, 176, 0.4) 100%);
+}
+
+.brand-analytics-kpi-card--green {
+  background: linear-gradient(135deg, rgba(13, 84, 43, 0.4) 0%, rgba(1, 102, 48, 0.4) 100%);
+}
+
+.brand-analytics-kpi-icon-container {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-analytics-kpi-icon-container--blue {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+.brand-analytics-kpi-icon-container--purple {
+  background: rgba(168, 85, 247, 0.2);
+}
+
+.brand-analytics-kpi-icon-container--green {
+  background: rgba(34, 197, 94, 0.2);
+}
+
+.brand-analytics-kpi-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-analytics-kpi-content {
+  flex: 1;
+}
+
+.brand-analytics-kpi-label {
+  font-size: 0.875rem;
+  color: #94A3B8;
+  margin-bottom: 0.5rem;
+  font-weight: 400;
+}
+
+.brand-analytics-kpi-value {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+}
+
+.brand-analytics-kpi-trend {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+}
+
+.brand-analytics-trend-arrow {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.brand-analytics-trend-text {
+  color: #94A3B8;
+}
+
+/* Chart Sections */
+.brand-analytics-chart-section {
+  margin-bottom: 2rem;
+}
+
+.brand-analytics-chart-card {
+  background: linear-gradient(135deg, #1D293D 0%, #0F172B 100%);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.brand-analytics-chart-header {
+  margin-bottom: 1.5rem;
+}
+
+.brand-analytics-chart-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand-analytics-chart-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.brand-analytics-chart-title {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+/* What Did Users Do? Horizontal Chart */
+.brand-analytics-horizontal-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.brand-analytics-action-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+}
+
+.brand-analytics-action-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.brand-analytics-action-label {
+  font-size: 0.875rem;
+  color: #94A3B8;
+  font-weight: 400;
+}
+
+.brand-analytics-action-bar-container {
+  width: 100%;
+  position: relative;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.brand-analytics-action-stats {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.brand-analytics-action-users {
+  color: #94A3B8;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.brand-analytics-action-percentage-badge {
+  background: rgba(59, 130, 246, 0.2);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  color: #60A5FA;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.brand-analytics-action-bar {
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
+
+/* User Engagement Depth Cards */
+.brand-analytics-depth-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.brand-analytics-depth-card {
+  background: linear-gradient(135deg, rgba(49, 65, 88, 0.5) 0%, rgba(29, 41, 61, 0.5) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.brand-analytics-depth-actions {
+  font-size: 0.875rem;
+  color: #94A3B8;
+  margin-bottom: 0.75rem;
+  font-weight: 400;
+}
+
+.brand-analytics-depth-users {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+}
+
+.brand-analytics-depth-percentage {
+  font-size: 0.875rem;
+  color: rgba(5, 223, 114, 1);
+}
+
+/* Insight Box */
+.brand-analytics-insight-box {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 8px;
+}
+
+.brand-analytics-insight-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.brand-analytics-insight-content {
+  flex: 1;
+}
+
+.brand-analytics-insight-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+}
+
+.brand-analytics-insight-text {
+  font-size: 0.875rem;
+  color: #94A3B8;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .brand-analytics-kpi-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brand-analytics-depth-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-analytics {
+    padding: 1rem;
+  }
+
+  .brand-analytics-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .brand-analytics-title-section {
+    text-align: left;
+    width: 100%;
+  }
+
+  .brand-analytics-kpi-section {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-analytics-depth-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-analytics-action-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .brand-analytics-action-label {
+    min-width: auto;
+  }
+
+  .brand-analytics-action-bar-container {
+    width: 100%;
+  }
+}

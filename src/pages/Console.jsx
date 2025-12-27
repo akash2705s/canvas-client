@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import AddUserModal from '../components/AddUserModal';
-import EditUserModal from '../components/EditUserModal';
+import AddUserModal from '../components/Modals/AddUserModal';
+import EditUserModal from '../components/Modals/EditUserModal';
 import Header from '../components/Header';
 import { getAuthToken } from '../utils/auth';
 import { getApiUrl } from '../utils/api';
